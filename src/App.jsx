@@ -59,7 +59,7 @@ function App() {
   return (
     <div className="app">
       <header>
-        <h1>Task Tracker</h1>
+        <h1>My Task Tracker - Version 2</h1>
         <p>Manage your daily work efficiently</p>
       </header>
 
